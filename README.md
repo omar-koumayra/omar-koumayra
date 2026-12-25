@@ -1,24 +1,41 @@
-# Omar Koumayra
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Omar Koumayra, written by one continuous line that starts as a tangle">
+</picture>
 
-Computer Science graduate (Lebanese University, 2026), based in Beirut. I like finding a slow manual task and building the tool that removes it.
+I find the slow, messy task and build the tool that untangles it. Computer Science graduate (Lebanese University, 2026), based in Beirut.
 
-## Projects
+<table>
+  <tr>
+    <td width="46%"><a href="https://github.com/omar-koumayra/attestation-workbook"><img src="assets/workbook.png" width="100%" alt="Illustration of the workbook: cases colored by age, a barcode label and daily reports"></a></td>
+    <td>
+      <h3><a href="https://github.com/omar-koumayra/attestation-workbook">Attestation workbook</a></h3>
+      <p>An Excel tool used every working day in a visa office. It makes the daily reports, prints the labels and flags the cases that have waited too long.</p>
+      <p><b>Excel VBA, Outlook</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/omar-koumayra/zed"><img src="assets/zed-card.jpg" width="100%" alt="One portrait redrawn by Zed as a single line, as cut paper and as a pile of objects"></a></td>
+    <td>
+      <h3><a href="https://github.com/omar-koumayra/zed">Zed</a></h3>
+      <p>My assistant, running on an Android phone. It answers in WhatsApp, takes voice commands and turns photos into art. This is astronaut Victor Glover in three of its styles.</p>
+      <p><b>Node.js, Python, OpenCV, ONNX Runtime</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://omar-koumayra.github.io/home-haven/"><img src="assets/home-haven.jpg" width="100%" alt="The Home Haven website, half in light mode and half in dark mode"></a></td>
+    <td>
+      <h3><a href="https://omar-koumayra.github.io/home-haven/">Home Haven</a></h3>
+      <p>My first website: made-up houses for sale, with a slideshow and a dark mode. Click the picture to open it.</p>
+      <p><b>HTML, CSS, JavaScript</b></p>
+    </td>
+  </tr>
+</table>
 
-**[Zed](https://github.com/omar-koumayra/zed)**: a personal assistant that runs on an Android phone. It answers in WhatsApp, takes voice commands, and turns photos into art.
-Node.js, Python, OpenCV, ONNX Runtime
+**University team projects:** a hotel management system (PHP, MySQL) and StudySmart, a study app for Android (Java).
 
-**[Attestation workbook](https://github.com/omar-koumayra/attestation-workbook)**: an Excel VBA tool used every day in a visa office for reports, labels and case tracking.
-Excel VBA, Outlook
+**I work with** SQL, Java, Python, PHP, C, JavaScript, Excel VBA, Bash and Git. I build with AI-assisted development (Claude Code).
 
-**[Home Haven](https://omar-koumayra.github.io/home-haven/)**: my first website, a house-listing site.
-HTML, CSS, JavaScript
+**Reach me** on [LinkedIn](https://www.linkedin.com/in/omar-koumayra-2b75143b9/) or at omarkoumayra5@gmail.com.
 
-## Tools
-
-SQL, Java, Python, PHP, C, JavaScript (Node.js), Excel VBA, Bash, Git
-
-I build with AI-assisted development (Claude Code).
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/omar-koumayra-2b75143b9/) | omarkoumayra5@gmail.com
+<sub>Original portrait: NASA. The workbook picture is an illustration with sample data.</sub>
