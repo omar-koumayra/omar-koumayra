@@ -15,6 +15,14 @@ I find the slow, messy task and build the tool that untangles it. Computer Scien
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/omar-koumayra/hotel-management-system"><img src="assets/hotel.jpg" width="100%" alt="The hotel system's dashboard, with reservations, free rooms and revenue"></a></td>
+    <td>
+      <h3><a href="https://github.com/omar-koumayra/hotel-management-system">Hotel management system</a></h3>
+      <p>A university team project. It takes bookings, refuses double bookings and tracks payments, with part of the logic in the database: triggers and a stored procedure.</p>
+      <p><b>PHP, MySQL</b></p>
+    </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/omar-koumayra/zed"><img src="assets/zed-card.jpg" width="100%" alt="One portrait redrawn by Zed as a single line, as cut paper and as a pile of objects"></a></td>
     <td>
       <h3><a href="https://github.com/omar-koumayra/zed">Zed</a></h3>
@@ -32,7 +40,7 @@ I find the slow, messy task and build the tool that untangles it. Computer Scien
   </tr>
 </table>
 
-**University team projects:** a hotel management system (PHP, MySQL) and StudySmart, a study app for Android (Java).
+**Also from university:** StudySmart, a study app for Android, built with a team (Java).
 
 **I work with** SQL, Java, Python, PHP, C, JavaScript, Excel VBA, Bash and Git. I build with AI-assisted development (Claude Code).
 
