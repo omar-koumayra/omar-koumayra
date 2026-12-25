@@ -26,7 +26,7 @@ I find the slow, messy task and build the tool that untangles it. Computer Scien
     <td><a href="https://github.com/omar-koumayra/zed"><img src="assets/zed-card.jpg" width="100%" alt="One portrait redrawn by Zed as a single line, as cut paper and as a pile of objects"></a></td>
     <td>
       <h3><a href="https://github.com/omar-koumayra/zed">Zed</a></h3>
-      <p>My assistant, running on an Android phone. It answers in WhatsApp, takes voice commands and turns photos into art. This is astronaut Victor Glover in three of its styles.</p>
+      <p>My assistant, running on an Android phone. It answers in WhatsApp, takes voice commands, runs chess puzzles and turns photos into art. This is astronaut Victor Glover in three of its styles.</p>
       <p><b>Node.js, Python, OpenCV, ONNX Runtime</b></p>
     </td>
   </tr>
